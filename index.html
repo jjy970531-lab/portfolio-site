@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - 키치한 포트폴리오</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text"> PORTFOLIO </span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">안녕하세요!</span>
+                    <span class="title-line">저는 꼭 </span>
+                    <span class="title-line highlight">필요한 카드</span>
+                    <span class="title-line">'정지용' 입니다.</span>
+                </h1>
+                <p class="hero-subtitle">키치하고 재미있는 웹을 만듭니다 🎨</p>
+                <a href="기획서.pdf" download="기획서.pdf" class="download-btn">
+                    <span>포트폴리오 다운로드</span>
+                    <span class="btn-emoji">📥</span>
+                </a>
+                <div class="floating-elements">
+                    <span class="floating-emoji">🎈</span>
+                    <span class="floating-emoji">🌟</span>
+                    <span class="floating-emoji">💫</span>
+                    <span class="floating-emoji">🎉</span>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <img src="card.png" alt="Profile" class="profile-image">
+                    <div class="image-glow"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card" data-project="1">
+                    <div class="card-header">
+                        <span class="card-number">01</span>
+                        <h3 class="card-title">강하닭</h3>
+                    </div>
+                    <div class="project-image-wrapper">
+                        <img src="강하닭.jpg" alt="강하닭" class="project-image">
+                    </div>
+                    <div class="card-content">
+                        <p>헬스를 너무 사랑하는 캐릭터'강하 닭'입니다. 이모티콘과 애니메이션을 통하여 그를 만나보세요!</p>
+                        <div class="card-tags">
+                            <span class="tag">캐릭터</span>
+                            <span class="tag">이모티콘</span>
+                            <span class="tag">애니메이션</span>
+                        </div>
+                    </div>
+                    <div class="card-decoration"></div>
+                </div>
+
+                <div class="project-card" data-project="2">
+                    <div class="card-header">
+                        <span class="card-number">02</span>
+                        <h3 class="card-title">좋은 사람이 아니에요</h3>
+                    </div>
+                    <div class="project-image-wrapper">
+                        <img src="좋은사람.jpg" alt="좋은사람" class="project-image">
+                    </div>
+                    <div class="card-content">
+                        <p>크리스마스날 못된 도둑을 도둑질을 하다가 한 아이에게 들키고 마는데 장님인 아이는 도둑을 산타로 착한합니다!</p>
+                        <div class="card-tags">
+                            <span class="tag">애니메이션</span>
+                            <span class="tag">뮤직비디오</span>
+                            <span class="tag">캐릭터</span>
+                        </div>
+                    </div>
+                    <div class="card-decoration"></div>
+                </div>
+
+                <div class="project-card" data-project="3">
+                    <div class="card-header">
+                        <span class="card-number">03</span>
+                        <h3 class="card-title">모루(MORU)</h3>
+                    </div>
+                    <div class="project-image-wrapper">
+                        <img src="모루.jpg" alt="모루" class="project-image">
+                    </div>
+                    <div class="card-content">
+                        <p>미라클모닝 커뮤니티 '모루(MORU)'입니다. 여러분은 게으른 게 아닙니다. 좋은 파트너를 만나지 못했을 뿐이죠</p>
+                        <div class="card-tags">
+                            <span class="tag">미라클모닝</span>
+                            <span class="tag">UX/UI</span>
+                            <span class="tag">캐릭터</span>
+                        </div>
+                    </div>
+                    <div class="card-decoration"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p class="contact-text">함께 일하고 싶으시다면 언제든지 연락주세요! 🚀</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <span>your.email@example.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">💼</span>
+                            <span>LinkedIn Profile</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🐙</span>
+                            <span>GitHub Profile</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">이름</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">이메일</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">메시지</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <span>보내기</span>
+                        <span class="btn-emoji">✨</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Made with ❤️ and lots of ☕</p>
+        <p class="footer-year">© 2024</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

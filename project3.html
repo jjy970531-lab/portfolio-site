@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>모루(MORU) - My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html" style="text-decoration: none; color: inherit;">
+                    <span class="logo-text"> PORTFOLIO </span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Project Detail Section -->
+    <section class="project-detail" style="padding: 120px 2rem 4rem; min-height: 100vh;">
+        <div class="container" style="max-width: 1000px; margin: 0 auto;">
+            <div style="margin-bottom: 3rem;">
+                <a href="index.html#projects" style="color: var(--color-pink); text-decoration: none; display: inline-flex; align-items: center; margin-bottom: 2rem; font-size: 1.1rem;">
+                    ← 프로젝트 목록으로 돌아가기
+                </a>
+            </div>
+
+            <div class="project-detail-content" style="background: var(--color-bg-light); padding: 3rem; border-radius: 20px; border: 2px solid var(--color-blue);">
+                <div class="project-detail-header" style="margin-bottom: 3rem;">
+                    <span style="color: var(--color-blue); font-size: 1.2rem; font-weight: bold;">PROJECT 03</span>
+                    <h1 style="font-size: 3rem; margin: 1rem 0; background: linear-gradient(135deg, var(--color-blue), var(--color-yellow)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+                        모루(MORU)
+                    </h1>
+                </div>
+
+                <div class="project-detail-image" style="margin-bottom: 3rem; text-align: center;">
+                    <video src="모루영상.mp4" controls style="max-width: 100%; border-radius: 15px; box-shadow: 0 10px 40px rgba(78, 205, 196, 0.3);"></video>
+                </div>
+
+                <div class="project-detail-description" style="line-height: 1.8; font-size: 1.1rem; color: var(--color-text-light); margin-bottom: 3rem;">
+                    <p style="font-size: 1.3rem; color: var(--color-text); margin-bottom: 1.5rem;">
+                        미라클모닝 커뮤니티 '모루(MORU)'입니다. 여러분은 게으른 게 아닙니다. 좋은 파트너를 만나지 못했을 뿐이죠
+                    </p>
+                    <p>
+                        모루(MORU)는 미라클모닝 실천을 위한 커뮤니티 플랫폼입니다. 이 프로젝트에서는 사용자 경험(UX)과 
+                        사용자 인터페이스(UI) 디자인에 중점을 두어, 아침 일찍 일어나기를 어려워하는 사용자들이 
+                        동기부여를 받고 서로를 응원할 수 있는 공간을 만들었습니다. 친근하고 격려하는 캐릭터를 통해 
+                        사용자들에게 긍정적인 에너지를 전달합니다.
+                    </p>
+                </div>
+
+                <div class="project-tags" style="display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 3rem;">
+                    <span class="tag" style="background: var(--color-blue); padding: 0.5rem 1.5rem; border-radius: 25px; font-weight: bold;">미라클모닝</span>
+                    <span class="tag" style="background: var(--color-pink); padding: 0.5rem 1.5rem; border-radius: 25px; font-weight: bold;">UX/UI</span>
+                    <span class="tag" style="background: var(--color-purple); padding: 0.5rem 1.5rem; border-radius: 25px; font-weight: bold;">캐릭터</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Made with ❤️ and lots of ☕</p>
+        <p class="footer-year">© 2024</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+

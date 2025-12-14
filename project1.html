@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>강하닭 - My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html" style="text-decoration: none; color: inherit;">
+                    <span class="logo-text"> PORTFOLIO </span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Project Detail Section -->
+    <section class="project-detail" style="padding: 120px 2rem 4rem; min-height: 100vh;">
+        <div class="container" style="max-width: 1000px; margin: 0 auto;">
+            <div style="margin-bottom: 3rem;">
+                <a href="index.html#projects" style="color: var(--color-pink); text-decoration: none; display: inline-flex; align-items: center; margin-bottom: 2rem; font-size: 1.1rem;">
+                    ← 프로젝트 목록으로 돌아가기
+                </a>
+            </div>
+
+            <div class="project-detail-content" style="background: var(--color-bg-light); padding: 3rem; border-radius: 20px; border: 2px solid var(--color-pink);">
+                <div class="project-detail-header" style="margin-bottom: 3rem;">
+                    <span style="color: var(--color-pink); font-size: 1.2rem; font-weight: bold;">PROJECT 01</span>
+                    <h1 style="font-size: 3rem; margin: 1rem 0; background: linear-gradient(135deg, var(--color-pink), var(--color-purple)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+                        강하닭
+                    </h1>
+                </div>
+
+                <div class="project-detail-image" style="margin-bottom: 3rem; text-align: center;">
+                    <video src="강하닭영상.mp4" controls style="max-width: 100%; border-radius: 15px; box-shadow: 0 10px 40px rgba(255, 107, 157, 0.3);"></video>
+                </div>
+
+                <div class="project-detail-description" style="line-height: 1.8; font-size: 1.1rem; color: var(--color-text-light); margin-bottom: 3rem;">
+                    <p style="font-size: 1.3rem; color: var(--color-text); margin-bottom: 1.5rem;">
+                        헬스를 너무 사랑하는 캐릭터 '강하닭'입니다. 이모티콘과 애니메이션을 통하여 그를 만나보세요!
+                    </p>
+                    <p>
+                        이 프로젝트는 건강한 라이프스타일을 추구하는 캐릭터 '강하닭'을 중심으로 한 
+                        캐릭터 디자인 및 이모티콘 제작 프로젝트입니다. 캐릭터의 독특한 개성과 헬스에 대한 열정을 
+                        이모티콘과 애니메이션을 통해 표현했습니다.
+                    </p>
+                </div>
+
+                <div class="project-tags" style="display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 3rem;">
+                    <span class="tag" style="background: var(--color-pink); padding: 0.5rem 1.5rem; border-radius: 25px; font-weight: bold;">캐릭터</span>
+                    <span class="tag" style="background: var(--color-purple); padding: 0.5rem 1.5rem; border-radius: 25px; font-weight: bold;">이모티콘</span>
+                    <span class="tag" style="background: var(--color-blue); padding: 0.5rem 1.5rem; border-radius: 25px; font-weight: bold;">애니메이션</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Made with ❤️ and lots of ☕</p>
+        <p class="footer-year">© 2024</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
